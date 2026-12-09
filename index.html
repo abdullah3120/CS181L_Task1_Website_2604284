@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Safety Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cyber Safety Awareness</h1>
+    <p>Simple habits that keep you safe online</p>
+    <nav>
+      <a href="#passwords">Passwords</a>
+      <a href="#phishing">Phishing</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#tip">Daily Tip</a>
+    </nav>
+    <button id="themeBtn" type="button">Switch to Dark Mode</button>
+  </header>
+
+  <main>
+    <section id="passwords">
+      <h2>Strong Passwords</h2>
+      <p>A strong password is long, unique and hard to guess.</p>
+      <ul>
+        <li>Use at least 12 characters.</li>
+        <li>Mix letters, numbers and symbols.</li>
+        <li>Never reuse one password on several accounts.</li>
+        <li>Turn on two-factor authentication.</li>
+      </ul>
+    </section>
+
+    <section id="phishing">
+      <h2>Spotting Phishing</h2>
+      <p>Phishing messages trick you into sharing private information.</p>
+      <button id="phishBtn" type="button">Show warning signs</button>
+      <ul id="phishList" hidden>
+        <li>Urgent threats such as "Your account will be closed!"</li>
+        <li>Sender address that looks slightly wrong.</li>
+        <li>Links that do not match the real website.</li>
+        <li>Unexpected attachments.</li>
+      </ul>
+    </section>
+
+    <section id="privacy">
+      <h2>Protecting Your Privacy</h2>
+      <p>Think before you share. Keep social media accounts private, update your software regularly and avoid public Wi-Fi for sensitive tasks.</p>
+    </section>
+
+    <section id="tip">
+      <h2>Daily Safety Tip</h2>
+      <p id="tipText">Click the button to get a safety tip.</p>
+      <button id="tipBtn" type="button">New tip</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Cyber Safety Awareness | CS 181L Lab 11</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
